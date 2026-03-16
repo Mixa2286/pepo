@@ -1,0 +1,7 @@
+print("Число учасников:")
+n = int(input(">>>"))
+for i in range(n):
+    print("Введите имя:")
+    name = input(">>> ")
+    print(f"Добро пожаловать, {name}")
+print("Групповой чат создан!")
